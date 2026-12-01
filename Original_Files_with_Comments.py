@@ -267,7 +267,7 @@ while running:
     # Safely remove balls
     removed_balls = set()
     for ball in balls_to_remove:
-        if ball not in removed_balls
+        if ball not in removed_balls:
             removed_balls.add(ball)
             if ball.body in space.bodies:
                 space.remove(ball.body, ball.shape)
