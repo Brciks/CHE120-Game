@@ -93,7 +93,7 @@ TIER_WARNINGS = {
 }
 
 # Power-Ups, size, shrink size for box, and their effects
-POWERUP_SPAWN_INTERVAL = 7.0  # Seconds between spawns
+POWERUP_SPAWN_INTERVAL = 12.0  # Seconds between spawns
 POWERUP_LIFETIME = 5.0        # Seconds before an uncollected orb disappears
 POWERUP_RADIUS = 20            # Size of the orb
 BOX_SHRINK_AMOUNT = 55         # Pixels each side wall slides inward during Shrink
